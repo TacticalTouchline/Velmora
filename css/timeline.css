@@ -1,0 +1,103 @@
+/* timeline.css — the vertical spine + era-card component for timeline.html.
+   Eras are shown as a sequence, not scaled proportionally to their real
+   duration (a millennium next to a five-year occupation can't share a
+   linear axis and stay legible) -- the same non-proportional convention
+   about.html itself uses for its chapters. */
+
+.tl-spine {
+  position: relative;
+  padding-left: 2.25rem;
+  border-left: 2px solid rgba(255,255,255,.12);
+  margin-left: .6rem;
+}
+
+.tl-era {
+  position: relative;
+  margin-bottom: 2.75rem;
+  scroll-margin-top: 5rem;
+}
+.tl-era:last-child { margin-bottom: 0; }
+
+.tl-era::before {
+  content: "";
+  position: absolute;
+  left: -2.56rem;
+  top: .3rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #0d1b2a;
+  border: 2px solid var(--amber, #fbbf24);
+}
+.tl-era.tl-empty::before { border-color: #3b4a5a; }
+
+.tl-era-range { color: var(--amber, #fbbf24); font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; margin-bottom: .25rem; }
+.tl-era h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.4rem;
+  color: #fff;
+  margin-bottom: .5rem;
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  flex-wrap: wrap;
+}
+.tl-era h2 a { color: inherit; text-decoration: none; border-bottom: 1px dotted rgba(255,255,255,.3); }
+.tl-era h2 a:hover { color: var(--amber, #fbbf24); border-color: var(--amber, #fbbf24); }
+
+.tl-count {
+  font-family: 'Lato', sans-serif;
+  font-size: .78rem;
+  font-weight: 400;
+  color: #9ca3af;
+  text-transform: none;
+  letter-spacing: 0;
+  background: rgba(255,255,255,.06);
+  border-radius: 999px;
+  padding: .15rem .7rem;
+}
+
+.tl-summary {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #dbe6ec;
+  max-width: 38rem;
+  margin: 0 0 .85rem;
+}
+
+.tl-toggle {
+  font-family: 'Lato', sans-serif;
+  font-size: .82rem;
+  color: #cbd5e1;
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: .4rem;
+  padding: .4rem .85rem;
+  cursor: pointer;
+  transition: border-color .2s, color .2s;
+}
+.tl-toggle:hover { color: var(--amber, #fbbf24); border-color: var(--amber, #fbbf24); }
+.tl-toggle[aria-expanded="true"] { color: var(--amber, #fbbf24); border-color: rgba(251,191,36,.4); }
+
+.tl-clubs {
+  list-style: none;
+  margin: .85rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: .5rem;
+}
+.tl-clubs a {
+  display: block;
+  font-size: .84rem;
+  color: #dbe6ec;
+  background: rgba(255,255,255,.03);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: .4rem;
+  padding: .5rem .7rem;
+  text-decoration: none;
+  transition: border-color .2s, color .2s;
+}
+.tl-clubs a:hover { color: var(--amber, #fbbf24); border-color: rgba(251,191,36,.4); }
+.tl-clubs .tl-club-city { display: block; color: #8b97a3; font-size: .74rem; margin-top: .1rem; }

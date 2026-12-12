@@ -131,3 +131,15 @@ html, body {
   background-attachment: fixed;
   min-height: 100%;
 }
+
+/* Glossary auto-links (js/glossaryLink.js) -- a quiet, distinct style from
+   .club-link so the two kinds of aside read differently at a glance: amber
+   dotted underline means "go to a club," this pale blue-grey one means
+   "look up a term." Only ever the first mention of a term per page. */
+.gloss-link {
+  color: inherit;
+  text-decoration: underline dotted rgba(148, 178, 200, .8);
+  text-underline-offset: 3px;
+  transition: color .2s;
+}
+.gloss-link:hover { color: #b7d3e6; }

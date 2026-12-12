@@ -93,7 +93,7 @@ function factsHtml(e) {
   if (c.stadium) cells.push(['Ground', `${esc(c.stadium)}${cap ? `<small>Capacity ${Number(cap).toLocaleString('en-GB')}</small>` : ''}`]);
   if (c.finances && c.finances.ownership_type) cells.push(['Ownership', esc(c.finances.ownership_type)]);
   if (c.club_values && c.club_values.length) cells.push(['Creed', c.club_values.map((v) => esc(stripQuotes(v))).join('<br>')]);
-  if (c.colors && c.colors.length) cells.push(['Colours', swatchesHtml(c.colors)]);
+  if (c.colors && c.colors.length) cells.push(['Colors', swatchesHtml(c.colors)]);
   if (c.supporter_objectives && Object.keys(c.supporter_objectives).length) {
     const top = Object.entries(c.supporter_objectives)
       .sort((a, b) => b[1] - a[1])
@@ -496,6 +496,7 @@ function renderClub(e) {
   wireFixtures(container);
   wireStoryTimeline(container);
   hydrateKits(c);
+  if (window.linkGlossaryTerms) window.linkGlossaryTerms('.cp-main, .cp-aside');
 }
 
 /* ---------- The Vanished XI ---------- */
@@ -519,7 +520,7 @@ function renderFog(e) {
           <div class="cp-fact"><dt>Founded</dt><dd>Unrecorded</dd></div>
           <div class="cp-fact"><dt>Ground</dt><dd>None</dd></div>
           <div class="cp-fact"><dt>Fixtures</dt><dd>None</dd></div>
-          <div class="cp-fact"><dt>Colours</dt><dd>${swatchesHtml(c.colors)}</dd></div>
+          <div class="cp-fact"><dt>Colors</dt><dd>${swatchesHtml(c.colors)}</dd></div>
         </dl></div>
         <div class="fog-narrow">${timelineHtml(c)}</div>
         <div class="fog-narrow"><div class="cp-aside" style="position:static">${storyCardHtml(c)}</div>
@@ -528,4 +529,5 @@ function renderFog(e) {
       </div>
     </div>`;
   wireStoryTimeline(container);
+  if (window.linkGlossaryTerms) window.linkGlossaryTerms('.fog-narrow');
 }

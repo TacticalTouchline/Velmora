@@ -45,7 +45,7 @@ export function mapCoordToPercent([cx, cy]) {
 
 /* ---------- People, traits and broken-image handling ---------- */
 // Shared by club.html (the "Legends and icons" section, the supporter-profile
-// bar) and the Map page's region panel, so both read the same names/colours
+// bar) and the Map page's region panel, so both read the same names/colors
 // and fail the same way when an asset is missing.
 export function initials(name) { return String(name).split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase(); }
 
@@ -99,7 +99,7 @@ export function honorsOf(club) {
     .map((code) => ({ code, name: COMPETITIONS[code] || code, years: [...ch[code].winnerIn].sort((a, b) => a - b) }));
 }
 
-/* ---------- Colour and contrast ---------- */
+/* ---------- Color and contrast ---------- */
 export const PAGE_BG = [13, 24, 40];
 
 export function parseRgb(s) {
@@ -113,7 +113,7 @@ export function contrast(a, b) {
   return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
 }
 
-// A highlight colour that is readable on the dark page: the club's secondary if it passes,
+// A highlight color that is readable on the dark page: the club's secondary if it passes,
 // then its primary, then a lightened version of the secondary.
 export function accessibleAccent(colors, bg = PAGE_BG, min = 4.5) {
   const cand = (colors || []).map(parseRgb);

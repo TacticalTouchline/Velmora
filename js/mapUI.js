@@ -3,7 +3,7 @@ import {
   initials, wireImages, MAP_COORD_SPACE,
 } from './clubHelpers.js';
 
-// Region -> accent colour, shared by the map fill (css/map.css) and the
+// Region -> accent color, shared by the map fill (css/map.css) and the
 // details panel's accent bar, so both always agree.
 const REGION_COLOR = {
   'central-velmora': '#f8be36',
@@ -80,7 +80,7 @@ export function setupRegionInteractivity({
     });
   }
 
-  // Same club-colour theming clubPage.js applies to document.body, but scoped
+  // Same club-color theming clubPage.js applies to document.body, but scoped
   // per card (via inline custom properties) since many clubs render at once.
   function clubTheme(club) {
     const colors = club.colors || [];

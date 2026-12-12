@@ -20,7 +20,7 @@ const CATEGORIES = [
   { id: 'sea', title: 'Sea and city', blurb: 'Ports, docks, and the towns that live on them.',
     names: ['Port Rivalry', 'The Drydock Derby', 'The Maritime Clash', 'Weave-Dock Derby'] },
   { id: 'heritage', title: 'Heritage against the new', blurb: 'Old institutions against upstarts, and town against country.',
-    names: ['Lake-River Classic', 'Riverbend Derby', 'Drosna Derby', 'Green Derby', 'Forest Derby', 'Paper vs Plough', 'The Bay Derby'] },
+    names: ['Lake-River Classic', 'Riverbend Derby', 'Drosna Derby', 'Green Derby', 'Forest Derby', 'Paper vs Plow', 'The Bay Derby'] },
   { id: 'kin', title: 'Kin and neighbors', blurb: 'Same street, same hill, same family, and the smallest arguments are the longest.',
     names: ['The Garden Derby', 'The Hive Road Derby', 'The High Road Derby'] },
 ];

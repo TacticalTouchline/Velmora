@@ -482,7 +482,7 @@ export const easternReaches = {
             club_history:`
                 <h3>The Line Meadow <span class="era-range">(1870s–1891)</span></h3>
                 <p>Braknov is where the Line turned a corner, and for some fifteen years it was the only place in Velmora where the Line could be crossed by a football. Beside the customs post, someone laid out a pitch and painted its halfway line across the boundary cairns. The Velmar side kicked off from the west and the Kovarai side from the east, and for ninety minutes the Line was something you passed the ball over. Spartak's supporters claim the eastern half of the meadow as the club's true birthplace, and Braknov Royals' supporters claim the western half. The two claims have never been reconciled, because both are true.</p>
-                <p>Nobody wrote the fixtures down. What survives is the meadow itself, behind a fence on the garrison road, and a custom: on the anniversary of the Line's breaking, the two clubs' supporters lay a ball on the centre circle and go home without speaking.</p>
+                <p>Nobody wrote the fixtures down. What survives is the meadow itself, behind a fence on the garrison road, and a custom: on the anniversary of the Line's breaking, the two clubs' supporters lay a ball on the center circle and go home without speaking.</p>
 
                 <h3>The Great Eastern Uprising <span class="era-range">(1891)</span></h3>
                 <p>Braknov calls the war of 1891 the <strong class="hl">Great Eastern Uprising</strong>, and it should know: the Line broke here in the fourth week, in a night that the town's Kovarai remember as the moment the passes stopped mattering. The frontier towns took the worst of it. When the union column took the garrison the next morning, the first thing its men are said to have done was to play football on the meadow, because there was a ball, and because it seemed the thing to do. Nobody in Braknov will say who scored.</p>
@@ -506,7 +506,7 @@ export const easternReaches = {
 
                 <h3>The Bastion Holds <span class="era-range">(1990s–present)</span></h3>
                 <p>The Thaw took the Foundation's money and left the Bastion. The club that survived was leaner and, to its own surprise, better. Spartak won the <strong class="hl">Super League</strong> in <strong class="hl">2005</strong>, earned through attrition rather than flair, the way everything else in Braknov is earned. The academy's finest, tactically astute defenders and midfielders built on work rate, are still routinely recruited away by bigger clubs before they can add to the collection.</p>
-                <p>Spartak remain <strong class="hl">The Border Guards</strong>, in a town that remembers which side everyone was on. The banners still hang. The motto is still discipline. And on the anniversary of the Line's breaking, a ball still lies on the centre circle of a meadow behind a fence, and nobody in the stadium will tell you who put it there.</p>
+                <p>Spartak remain <strong class="hl">The Border Guards</strong>, in a town that remembers which side everyone was on. The banners still hang. The motto is still discipline. And on the anniversary of the Line's breaking, a ball still lies on the center circle of a meadow behind a fence, and nobody in the stadium will tell you who put it there.</p>
               `,
             club_values: ["Discipline is victory."],
             club_slogan:
@@ -704,10 +704,10 @@ export const easternReaches = {
                 <p>By the end of the 1930s Braknov had two football clubs and one argument. Spartak Ironfield had the garrison, and the banners that turned the old Line mottos upside down. Royal Parade Grounds had the old officer families, and the manner of authority that came with them. Every derby was the Great Eastern Uprising in ninety-minute installments, and the town had begun to notice that it could no longer walk down a street without being asked which side it stood on.</p>
                 <h3>A Club With No Side to Take <span class="era-range">(1940–1945)</span></h3>
                 <p>A group of schoolteachers and music instructors, tired of choosing a side neither of them believed in, founded something else in <strong class="hl">1940</strong>, on the meadows outside town. <strong class="hl">Meadowbell Athletic</strong> was meant to be football the way the founders remembered it before the city split into guard and crown: played for the joy of it, not for anyone's cause. The colors, pale green and forest green, came from the meadow. The name came from the old bell the meadow choir used to ring for evensong.</p>
-                <p>The occupation of the coast in 1940 never reached Braknov, but it emptied the town of young men, and for five years the club was mostly teachers, choirmasters and boys too young to be called up. The Songbirds trained by singing, which the founders swore was sound tactical practice.</p>
+                <p>The Coast Occupation of 1940 never reached Braknov, but it emptied the town of young men, and for five years the club was mostly teachers, choirmasters and boys too young to be called up. The Songbirds trained by singing, which the founders swore was sound tactical practice.</p>
                 <h3>The Songbirds Find Their Voice <span class="era-range">(1946–1970s)</span></h3>
                 <p>The style that earned the nickname set in early: light on the ball, expressive, more interested in a passage of play that sings than a scoreline that settles an argument. <strong class="hl">Meadowring Park</strong> never flew banners or recited mottos. What carried across the meadow on matchday was old Braknov folk harmony, terraces humming before they broke into song, the way meadow choirs had done long before anyone in this city thought to divide it in two.</p>
-                <p>The club also became, in the 1950s, the unofficial keeper of the <strong class="hl">Line Meadow</strong>. Its groundsmen mend the fence around the old pitch on the garrison road, and every year on the anniversary of the Line's breaking they are the ones who unlock the gate for the two sets of supporters who come to lay a ball on the centre circle.</p>
+                <p>The club also became, in the 1950s, the unofficial keeper of the <strong class="hl">Line Meadow</strong>. Its groundsmen mend the fence around the old pitch on the garrison road, and every year on the anniversary of the Line's breaking they are the ones who unlock the gate for the two sets of supporters who come to lay a ball on the center circle.</p>
                 <h3>Neutral Ground <span class="era-range">(1980s–2000s)</span></h3>
                 <p>Meadowbell's youth programme has quietly become the most productive in the city, a training ground that families from both Spartak Ironfield and Royal Parade Grounds send their children to without a second thought. It may be the single most subversive thing about the club: everyone in Braknov agrees to disagree, right up until their kids need somewhere to actually learn the game.</p>
                 <p>The Songbirds play in the <strong class="hl">South Velmoran Regional League</strong> by an accident of railway geography. The regional leagues are named for the four lines out of Valdren, not for the compass, and the Braknov meadow halt sits on a branch of the Southern Line.</p>
@@ -881,12 +881,12 @@ export const easternReaches = {
                 <p>Lurngrad's smokehouse district grew up beside the eastern quays, where the coal-boats loaded and the fish came in to be cured over open fires. Kovarai families who had come ashore at the eastern quays in the 1880s settled there, in streets that were black by the end of every shift. The district had cobbles, coal yards and a great many children, and until the middle of the twentieth century it did not have a single proper football pitch.</p>
                 <h3>Born in the Smokehouse District <span class="era-range">(1957)</span></h3>
                 <p><strong class="hl">Sootmark Town</strong> was founded in <strong class="hl">1957</strong> by street footballers and factory hands from the district, a wave of Kovarai industrial families two generations removed from the Line, playing on cobbles and coal-yard scraps because nobody had built them a pitch. The rebellion is in the name. Soot was not something to hide from. It was proof of a shift's work done.</p>
-                <p>The first ground was a strip of cinder between two smokehouses. The first kit was red and grey, the colors of a coal fire and the ash left behind by it, sewn together from three donated jerseys.</p>
+                <p>The first ground was a strip of cinder between two smokehouses. The first kit was red and gray, the colors of a coal fire and the ash left behind by it, sewn together from three donated jerseys.</p>
                 <h3>No Shine Without Soot <span class="era-range">(1960s–1980s)</span></h3>
                 <p><strong class="hl">Ashfield Park</strong> was built on slag and cinder, and it never lost its unpolished edge. The Charcoals played fierce, scrappy football, and the terrace motto, <em>No Shine Without Soot</em>, doubled as the district's verdict on the genteel clubs across town. Blossomridge, with its botanists, and Lurngrad United, with its Trade Alliance, were regarded on the terraces as clubs for people who had never had to wash.</p>
                 <p>The club began to feed Bluehollow Atlantic with young players, who went down to the estuary quarter with the district's accent and came back on loan with the estuary's.</p>
                 <h3>The Smoke Clears <span class="era-range">(1990s–2000s)</span></h3>
-                <p>The Thaw closed the smokehouses one by one. Fewer families cured fish, the coal-boats loaded less, and the district began to empty. Sootmark Town declined every offer to rebrand around the change, and kept the cinder, the red and grey, and the motto. The rest of Lurngrad tidied itself up. The Charcoals did not.</p>
+                <p>The Thaw closed the smokehouses one by one. Fewer families cured fish, the coal-boats loaded less, and the district began to empty. Sootmark Town declined every offer to rebrand around the change, and kept the cinder, the red and gray, and the motto. The rest of Lurngrad tidied itself up. The Charcoals did not.</p>
                 <h3>Still Unpolished <span class="era-range">(2026)</span></h3>
                 <p>The smokehouse district doesn't smoke much anymore, but Sootmark Town has never bothered rebranding around that fact. Ashfield Park still fills with the same rebellious, unpolished crowd, and the Charcoals remain proudly one of the least glamorous names in the Eastern Reaches pyramid. The <strong class="hl">Smokehouse Derby</strong> against Lurngrad United is the fixture the district cares about most: the unpolished pride of the old quarter against the civic project that was built to unify it, and has never once asked its opinion.</p>
             `,
@@ -983,10 +983,10 @@ export const easternReaches = {
               },
               {
                 "title": "Oh Sootmark Boys (Ole Ole Ole)",
-                "style": "repetitive crowd favourite",
+                "style": "repetitive crowd favorite",
                 "lyrics": [
                   "Ohhh Sootmark boys, ole ole ole!",
-                  "Black and grey, we’re here to play!",
+                  "Black and gray, we’re here to play!",
                   "We’ll score one, we’ll score two,",
                   "And the Town will run right through!"
                 ]
@@ -998,7 +998,7 @@ export const easternReaches = {
                   "We are, we are, the coal dust army!",
                   "Fight all night, and fight all day!",
                   "We are, we are, the coal dust army!",
-                  "Black and grey will win the way!"
+                  "Black and gray will win the way!"
                 ]
               },
               {
@@ -1515,7 +1515,7 @@ export const easternReaches = {
                 <h3>Beachside Leagues <span class="era-range">(1958–1970s)</span></h3>
                 <p>Bluehollow Atlantic was born from a coastal shipping firm's youth initiative in <strong class="hl">1958</strong>: a beach league for the sons of the pilots, the stevedores and the quay clerks, played at low tide on the estuary sands. Old Velmar maritime stock, the founders were drawn to swift counter-attacking play and wide formations, a mirror to the rhythm of the sea they worked. The club grew from those beachside leagues into a semi-professional force, and its first matches at <strong class="hl">Tidemark Park</strong> were played where the high-tide line had once been.</p>
                 <h3>Turning Professional <span class="era-range">(1980s–1990s)</span></h3>
-                <p>The shipping firm's backing turned the club fully professional in the 1980s, and the Tide took its place in the National Liga. Players came down from the smokehouse district, Sootmark Town supplying a steady line of them, and the club acquired a reputation for compact, disciplined football and a defence that sailed in formation.</p>
+                <p>The shipping firm's backing turned the club fully professional in the 1980s, and the Tide took its place in the National Liga. Players came down from the smokehouse district, Sootmark Town supplying a steady line of them, and the club acquired a reputation for compact, disciplined football and a defense that sailed in formation.</p>
                 <h3>The Tidemark <span class="era-range">(2000s–2010s)</span></h3>
                 <p>The firm sold to a limited liability company, which kept the name, the badge and the anchor. Tidemark Park became known as much for its partnerships with oceanic conservation organizations as for its football, a rare case of an old fishing-and-shipping club finding a genuinely modern identity without losing its origin story. The board's expectations are consistency and resilience, and the club avoids risky signings on principle.</p>
                 <h3>Griffin and Ocean <span class="era-range">(2010s–present)</span></h3>
@@ -1643,7 +1643,7 @@ export const easternReaches = {
                   "We’ve got the ocean behind us,",
                   "We’ve got the wind in our sails,",
                   "Your keeper looks seasick already,",
-                  "And your defence is starting to fail!"
+                  "And your defense is starting to fail!"
                 ]
               }
             ],
@@ -2097,7 +2097,7 @@ export const easternReaches = {
                 <h3>Lighthouse Keepers and Port Workers <span class="era-range">(1939)</span></h3>
                 <p>Pebbleline Albion was formed in <strong class="hl">1939</strong> by lighthouse keepers and port workers, in the last year of peace. It carries the old Velmar coastal temperament in full: a calm but serious club that plays structured football and values slow, steady growth over flash. <strong class="hl">Pebblepark Arena</strong> sits exactly where you would expect, close enough to hear the tide, far enough from the noise of the city's newer, harder clubs.</p>
                 <h3>The Dark Lights <span class="era-range">(1940–1945)</span></h3>
-                <p>The occupation of the coast in 1940 put out the lights. The keepers were ordered to darken every lamp on the Ostravaj shore, and the club's first five years were played in a landscape that had, for the first time in living memory, no lighthouses. The players walked to matches along the shingle in the dark, and the club still counts the miles.</p>
+                <p>The Coast Occupation of 1940 put out the lights. The keepers were ordered to darken every lamp on the Ostravaj shore, and the club's first five years were played in a landscape that had, for the first time in living memory, no lighthouses. The players walked to matches along the shingle in the dark, and the club still counts the miles.</p>
                 <h3>Rock Steady <span class="era-range">(1950s–1990s)</span></h3>
                 <p>The Shoremen settled into a structure they have never left: a back line that moves as one, a midfield that never hurries, and a coach's notebook that has, in seventy years, changed formation twice. Pebbleline became a feeder for Ostravaj Sporting, and were on good terms with Bluehollow Atlantic down the coast. It never sought promotion and never pretended not to want it.</p>
                 <h3>Still Watching the Water <span class="era-range">(2000s–present)</span></h3>
@@ -2199,7 +2199,7 @@ export const easternReaches = {
                 ]
               },
               {
-                "title": "Rock Solid Defence",
+                "title": "Rock Solid Defense",
                 "style": "defensive pride",
                 "lyrics": [
                   "Rock solid, rock solid, Pebbleline wall,",
@@ -2416,7 +2416,7 @@ export const easternReaches = {
                 "style": "matchday banter",
                 "lyrics": [
                   "From the hive to the pitch,",
-                  "We’ll make your defence twitch,",
+                  "We’ll make your defense twitch,",
                   "Pass and run, pass and run,",
                   "Bumblefield’s second to none!"
                 ]
@@ -2697,7 +2697,7 @@ export const easternReaches = {
                 <p>The club set its stall out at once. It would play with technical precision, sportsmanship and defensive discipline, applaud the opposition's goals, and never argue with a referee. This was less a tactic than a code of conduct, drawn from the tutors' idea of how gentlemen should lose. In 1925 Ostravaj's working families answered with a club of their own, <strong class="hl">Ostravaj Sporting</strong>, and the <strong class="hl">Duel of Crowns</strong>, a century-old argument over which club actually represents the town, began.</p>
 
                 <h3>Honor Through Precision <span class="era-range">(1940–1962)</span></h3>
-                <p>The coast occupation missed Ostravaj, but it did not miss its principles. When the occupier's garrison on the coast sent a challenge to the inland clubs in 1942, Korona declined it in a letter the club still displays, two lines long and impeccably worded. The town has been quoting the second line ever since.</p>
+                <p>The Coast Occupation missed Ostravaj, but it did not miss its principles. When the occupier's garrison on the coast sent a challenge to the inland clubs in 1942, Korona declined it in a letter the club still displays, two lines long and impeccably worded. The town has been quoting the second line ever since.</p>
                 <p>After the war the Crown's decade arrived. Korona won the <strong class="hl">league in 1947</strong> and the <strong class="hl">Cup in 1949</strong>, and then, under the Compact, when every other serious club was leaning on the state, the noble amateurs quietly won on their endowment: the <strong class="hl">Cup in 1954</strong>, <strong class="hl">league titles in 1955 and 1956</strong> and the <strong class="hl">Cup in 1956</strong>, then the <strong class="hl">league in 1959</strong> and <strong class="hl">1962</strong>. <strong class="hl">Korona Crown Arena</strong> was never full for these triumphs, since the town was small, but it was always immaculate.</p>
 
                 <h3>Descent, With Manners <span class="era-range">(1970s–1990)</span></h3>
@@ -2913,7 +2913,7 @@ export const easternReaches = {
                 <h3>Rising Stars <span class="era-range">(1998–2010s)</span></h3>
                 <p>Known for technical football and smart marketing, the club rose steadily through the leagues, promoted out of the regional game in 2001, and built its identity on youth: a squad younger than any other in the National Liga, an academy tied to the technical school on the hill and a brand that gave away scarves at the marina. Velmorsk supporters of the older clubs sneered. Velmorsk's young people came in thousands.</p>
                 <h3>The Bay Derby <span class="era-range">(2010s–present)</span></h3>
-                <p>It took the Baylights twenty years to find a rival, and it was Velmorsk Mariners, the old salt of the waterfront, the club that had been building ships when City's owners were still building shopping centres. The <strong class="hl">Bay Derby</strong> is new money against old salt on the same waterfront, a fixture that both clubs claim to be too grown-up for and neither misses.</p>
+                <p>It took the Baylights twenty years to find a rival, and it was Velmorsk Mariners, the old salt of the waterfront, the club that had been building ships when City's owners were still building shopping centers. The <strong class="hl">Bay Derby</strong> is new money against old salt on the same waterfront, a fixture that both clubs claim to be too grown-up for and neither misses.</p>
                 <h3>Thirty Years of Ambition <span class="era-range">(2026)</span></h3>
                 <p>Three decades on from the marina project that created it, Velmorsk City remains the coast's most self-consciously modern club, technically sharp and commercially savvy, still the rising star it was billed as in 1995, and finally starting to look like it might actually arrive. The board's brief is to push for the playoffs and maintain a solid defensive record. Its slogan, <em>Bright lights, big dreams</em>, has stopped sounding like an advertisement.</p>
             `,
@@ -2999,10 +2999,10 @@ export const easternReaches = {
               {
               "title": "Velmorsk Forever",
               "lyrics": [
-                "By the river, under steel-grey skies,",
+                "By the river, under steel-gray skies,",
                 "Velmorsk rises, proud and wise,",
                 // "From cobbled streets to factory light,",
-                // "We’ll wear our colours in the fight.",
+                // "We’ll wear our colors in the fight.",
                 // "",
                 "Velmorsk forever, our hearts won’t sway,",
                 "City’s ours, come what may,",
@@ -3045,7 +3045,7 @@ export const easternReaches = {
                   "You’ll never take our city,",
                   "Our walls are built too high,",
                   "Our roar will shake the terraces,",
-                  "Our colours touch the sky!"
+                  "Our colors touch the sky!"
                 ]
               },
               {
@@ -3260,14 +3260,14 @@ export const easternReaches = {
               "Baylight Terrace"
             ],
             traditions: [
-              "The Anchor Stamp: season tickets are stamped with a small anchor, in memory of the occupation years.",
+              "The Anchor Stamp: season tickets are stamped with a small anchor, in memory of the Occupation years.",
               "The Harbor Bell: a bell from the old shipyard is rung before every home game."
             ],
             chants: [
               {    
                 "title": "Sail On, Mariners",
                   "lyrics": [
-                    "From the harbour to the deep blue sea,",
+                    "From the harbor to the deep blue sea,",
                     "Velmorsk sails to victory,",
                     "Through wind and wave, we’ll never fall,",
                     "The Mariners, the best of all!",
@@ -3315,9 +3315,9 @@ export const easternReaches = {
                 ]
               },
               {
-                "title": "The Harbour’s Ours",
+                "title": "The Harbor’s Ours",
                 "lyrics": [
-                  "The harbour’s ours, the sea’s ours too,",
+                  "The harbor’s ours, the sea’s ours too,",
                   "Velmorsk white, Velmorsk blue,",
                   "No landlub club can match our crew,",
                   "We’ll sail right over you!"
@@ -3406,12 +3406,12 @@ export const easternReaches = {
             stadium: "Hollowlight Arena",
             coord: [260, 300],
             club_history:`
-                <h3>The Grey Coast <span class="era-range">(before 1955)</span></h3>
+                <h3>The Gray Coast <span class="era-range">(before 1955)</span></h3>
                 <p>Velmorsk has a great deal of weather and very little sun, and the district's people had long since stopped remarking on it. The town's gardeners grew what could be grown under glass, and its engineers, who knew a good deal about heat, began in the early 1950s to think about how to catch more of what little there was. Somebody had to be the first to care about the sun. It was a solar engineer and his neighbor the gardener, over a fence.</p>
                 <h3>Solar Pioneers and Gardeners <span class="era-range">(1955)</span></h3>
                 <p><strong class="hl">Sunhollow FC</strong> was established in <strong class="hl">1955</strong> by solar energy pioneers and local gardeners, and has always emphasized eco-consciousness and joyful football over grim results. The founders were a Velmar club content to grow slowly, like the gardens they tended. The colors, yellow and green, were chosen for sun and leaf. <strong class="hl">Hollowlight Arena</strong> was built in a hollow that caught the last light of the afternoon, its stand angled so that the terrace faced the low sun.</p>
                 <h3>Where the Sun Never Sets <span class="era-range">(1960s–1990s)</span></h3>
-                <p>At sixty-five degrees north the sun barely dips in June, and the club took the fact for a gift. The <strong class="hl">Midnight Match</strong>, a fixture played at eleven at night on the longest evening of the year, in daylight, became its most cherished tradition, and its slogan, <em>Where the sun never sets</em>, less a boast about form than a description of the matchday mood. The terrace sang the club's unofficial anthem, <em>Your Town's So Grey</em>, with affection.</p>
+                <p>At sixty-five degrees north the sun barely dips in June, and the club took the fact for a gift. The <strong class="hl">Midnight Match</strong>, a fixture played at eleven at night on the longest evening of the year, in daylight, became its most cherished tradition, and its slogan, <em>Where the sun never sets</em>, less a boast about form than a description of the matchday mood. The terrace sang the club's unofficial anthem, <em>Your Town's So Gray</em>, with affection.</p>
                 <h3>Cooperative Roots <span class="era-range">(2000s–2010s)</span></h3>
                 <p>The club found a new relevance as an eco-conscious brand: its floodlights ran on solar cells, its groundsmen composted the turf and its board, a cooperative of gardeners, engineers and teachers, ran a principled, adaptive football side that supported local talent and operated sustainably. It did not win a great deal.</p>
                 <h3>Growing Slowly <span class="era-range">(2026)</span></h3>
@@ -3483,9 +3483,9 @@ export const easternReaches = {
             ],
             chants :[
               {
-                "title": "Your Town’s So Grey",
+                "title": "Your Town’s So Gray",
                 "lyrics": [
-                  "Your town’s so grey,",
+                  "Your town’s so gray,",
                   "It’s dull all day,",
                   "Come to the Hollow,",
                   "And watch how we play!"
@@ -3568,9 +3568,9 @@ export const easternReaches = {
                 <h3>The Misty Peaks <span class="era-range">(before 1933)</span></h3>
                 <p>Above Velmorsk the land rises fast into a chain of granite peaks that hold the clouds against them, and it thunders there more often than anywhere else on the coast. The shepherds and quarrymen who lived under them kept their own calendar, tied to the weather rather than the almanac, and the town's sailors, who read the same sky from the other side, regarded them with respect.</p>
                 <h3>Down From the Misty Peaks <span class="era-range">(1933)</span></h3>
-                <p>Formed in <strong class="hl">1933</strong> in the misty peaks above Velmorsk, <strong class="hl">Thunderspire Rovers</strong> built their identity on aggressive vertical play and intense matchdays under dark clouds: highland Velmar temperament, transplanted to a coastal city and made harder by the climb. The colors, black and stormy grey, were chosen for the sky. <strong class="hl">Stormhead Hill</strong> was the first ground to be cut into the hillside, and its terraces are still the steepest in the East.</p>
+                <p>Formed in <strong class="hl">1933</strong> in the misty peaks above Velmorsk, <strong class="hl">Thunderspire Rovers</strong> built their identity on aggressive vertical play and intense matchdays under dark clouds: highland Velmar temperament, transplanted to a coastal city and made harder by the climb. The colors, black and stormy gray, were chosen for the sky. <strong class="hl">Stormhead Hill</strong> was the first ground to be cut into the hillside, and its terraces are still the steepest in the East.</p>
                 <h3>Under Dark Clouds <span class="era-range">(1940s–1970s)</span></h3>
-                <p>The occupation left the peaks alone, and the club played on through the war in front of a few hundred shepherds and a great many sheep. In the decades after it developed a reputation for the weather on its ground, hail in September, sleet in October, and a wind that carried the ball into the stand. Visiting sides began to talk about the weather almost as much as the football.</p>
+                <p>The Coast Occupation left the peaks alone, and the club played on through the war in front of a few hundred shepherds and a great many sheep. In the decades after it developed a reputation for the weather on its ground, hail in September, sleet in October, and a wind that carried the ball into the stand. Visiting sides began to talk about the weather almost as much as the football.</p>
                 <h3>The Stormcallers <span class="era-range">(1980s–2010s)</span></h3>
                 <p>The supporters gave the club its nickname and, in the 1980s, its ritual: a bass drum that beats thunder before every home kick-off, tuned to the noise of the peaks. <em>Bring the thunder!</em> is the club's slogan and the terrace's instruction. The board's expectations, grit and pride, a strong work ethic, and fierce competition with its rivals, have never needed restating.</p>
                 <h3>The Weather Hasn't Changed <span class="era-range">(2026)</span></h3>

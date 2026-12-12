@@ -987,11 +987,11 @@ export const westernPlateau = {
             coord: [90, 200],
             club_history:`
                 <h3>The Quarry Village <span class="era-range">(before 1910)</span></h3>
-                <p>Before the ore, Karnov was a village on the volcanic plateau where the Velmar quarried gritstone and grazed hill sheep on ground nobody else wanted. It sat in one of the country's coldest and least hospitable corners, treeless, ash-grey and windswept, and its people were the sort who liked it that way. The stone from Karnov's quarry, coarse and hard, was used to sharpen every blade in the western fjords. It was called <em>grit</em>, and it was what the village was known for.</p>
+                <p>Before the ore, Karnov was a village on the volcanic plateau where the Velmar quarried gritstone and grazed hill sheep on ground nobody else wanted. It sat in one of the country's coldest and least hospitable corners, treeless, ash-gray and windswept, and its people were the sort who liked it that way. The stone from Karnov's quarry, coarse and hard, was used to sharpen every blade in the western fjords. It was called <em>grit</em>, and it was what the village was known for.</p>
                 <p>The village kept greyhounds for coursing hares across the plateau, and it played hall-ball at the midsummer moot with more enthusiasm than skill. When the British traders' football reached the Western Plateau in the 1900s, the village took to it as if it had been waiting.</p>
 
                 <h3>The Grit on the Hill <span class="era-range">(1910–1919)</span></h3>
-                <p><strong class="hl">Old Karnov Grit</strong> was founded in <strong class="hl">1910</strong>, before anyone in Karnov had seen a drill rig, by the quarrymen and shepherds of the old village. They named the club for the stone and the nickname followed from the dogs: <strong class="hl">The Greyhounds</strong>. Their ground, <strong class="hl">Gritfield</strong>, was a slope of hard grey turf above the quarry that no visiting side had ever found comfortable, and the club's reputation for a slow start and an explosive finish dates from its earliest seasons.</p>
+                <p><strong class="hl">Old Karnov Grit</strong> was founded in <strong class="hl">1910</strong>, before anyone in Karnov had seen a drill rig, by the quarrymen and shepherds of the old village. They named the club for the stone and the nickname followed from the dogs: <strong class="hl">The Greyhounds</strong>. Their ground, <strong class="hl">Gritfield</strong>, was a slope of hard gray turf above the quarry that no visiting side had ever found comfortable, and the club's reputation for a slow start and an explosive finish dates from its earliest seasons.</p>
                 <p>They were, by the standards of the time, dominant in pre-league regional football on that strength alone. Nobody outside the plateau took much notice. That changed in 1920.</p>
 
                 <h3>The First Champions <span class="era-range">(1920–1926)</span></h3>
@@ -999,7 +999,7 @@ export const westernPlateau = {
                 <p>Grit won the <strong class="hl">league in 1925</strong> and the <strong class="hl">Cup in 1926</strong>, and the quarrymen made a show of not noticing how much the Ironfields were spending.</p>
 
                 <h3>The Village that Beat the Boomtown <span class="era-range">(1926–1950)</span></h3>
-                <p>What followed was one of the great overlooked dynasties in Velmoran football. Old Karnov Grit took <strong class="hl">Cups in 1928, 1929 and 1930</strong>, the <strong class="hl">league in 1936</strong> and the <strong class="hl">Cup in 1937</strong>, and then the war years, when the league ran among the inland clubs and the Greyhounds had the plateau's discipline and its cold to themselves: <strong class="hl">league titles in 1941 and 1942</strong> and a <strong class="hl">Cup in 1942</strong> completed a double in the darkest winter of the occupation. A club nobody in the capital had thought about was winning things in front of a few hundred people on a frozen hillside.</p>
+                <p>What followed was one of the great overlooked dynasties in Velmoran football. Old Karnov Grit took <strong class="hl">Cups in 1928, 1929 and 1930</strong>, the <strong class="hl">league in 1936</strong> and the <strong class="hl">Cup in 1937</strong>, and then the war years, when the league ran among the inland clubs and the Greyhounds had the plateau's discipline and its cold to themselves: <strong class="hl">league titles in 1941 and 1942</strong> and a <strong class="hl">Cup in 1942</strong> completed a double in the darkest winter of the Coast Occupation. A club nobody in the capital had thought about was winning things in front of a few hundred people on a frozen hillside.</p>
                 <p>They began to take in the Kovarai sons of the ore rush, too, quietly and without ceremony, so that by the 1940s the Grit was a village club whose eleven spoke both languages in the dressing room and wrote its team sheets in neither.</p>
 
                 <h3>Velmora's Forgotten Giant <span class="era-range">(1951–1976)</span></h3>
@@ -1157,7 +1157,7 @@ export const westernPlateau = {
 
                 <h3>Boom and Bust <span class="era-range">(1927–1949)</span></h3>
                 <p>Ore prices fall, and the club fell with them. The company that had bought champions in the 1920s let them go in the 1930s, and the Ironfields lived through the middle decades in the same cycle as the metal itself: a good year, a cut, a bad year, a rescue. Miner's Hollow, the ground the workers dug out of the plateau themselves, kept its terraces full through all of it, because a boom-and-bust town needs somewhere to be angry that costs nothing.</p>
-                <p>The coast occupation of 1940 never reached the Plateau, but it took the ports the ore went out through, and for five years the mines produced iron with nowhere to send it. The club played on in front of crowds who had reason to be.</p>
+                <p>The Coast Occupation of 1940 never reached the Plateau, but it took the ports the ore went out through, and for five years the mines produced iron with nowhere to send it. The club played on in front of crowds who had reason to be.</p>
 
                 <h3>The Compact Years <span class="era-range">(1950–1953)</span></h3>
                 <p>The Reconstruction Compact of 1948 placed the ore industries under a single state plan, and the plan, for a short and happy period, discovered Karnov. Ironfields won the <strong class="hl">Cup in 1950</strong>, the <strong class="hl">league in 1952</strong>, and a <strong class="hl">league and Cup double in 1953</strong>, at a stadium whose seats the planners paid for and whose supporters did not thank them. The club's slogan, <em>Dig Deep, Bleed Red</em>, was painted across the terrace roof that year, and it has not been repainted since.</p>
@@ -1783,8 +1783,8 @@ export const westernPlateau = {
                 <p>The Paper Kings were founded in 1955 by pulp mill workers and remain deeply tied to the printing press and literary scene of Thuvak, an old Velmar coastal town's industry that leaned toward ink rather than iron, and a club culture to match.</p>
                 <h3>Pressfold Park <span class="era-range">(1955–1980s)</span></h3>
                 <p>Pressfold Park sponsors reading initiatives across the city; the club genuinely believes in sharp minds on and off the pitch, and has built its whole identity around proving it. Its academy report cards, unusually, include a reading list alongside the training schedule.</p>
-                <h3>Paper vs Plough <span class="era-range">(1955–present)</span></h3>
-                <p>The <strong class="hl">Paper vs Plough</strong> derby against Thuvak Harriers, farming-cooperative roots against pulp-mill identity, is the argument the whole town has an opinion on: two very different Thuvak trades, one derby. Gullwing Albion feeds the club academy talent from further along the coast, and Harborlight Athletic, on good terms, gives Thuvak's watchful lighthouse keepers and its literary mill-workers something in common after all.</p>
+                <h3>Paper vs Plow <span class="era-range">(1955–present)</span></h3>
+                <p>The <strong class="hl">Paper vs Plow</strong> derby against Thuvak Harriers, farming-cooperative roots against pulp-mill identity, is the argument the whole town has an opinion on: two very different Thuvak trades, one derby. Gullwing Albion feeds the club academy talent from further along the coast, and Harborlight Athletic, on good terms, gives Thuvak's watchful lighthouse keepers and its literary mill-workers something in common after all.</p>
                 <h3>Still Sharp Minds <span class="era-range">(2026)</span></h3>
                 <p>Seventy years on, Pressfold Park still sponsors reading initiatives across Thuvak. The Paper Kings' belief in sharp minds on and off the pitch has become as much a part of the city's identity as the printing presses that founded it.</p>
             `,
@@ -1825,7 +1825,7 @@ export const westernPlateau = {
             ],
             derbies: [
               {
-                name: "Paper vs Plough",
+                name: "Paper vs Plow",
                 team2: "Thuvak Harriers",
                 history: "Thuvak Harriers' farming-cooperative roots against Thuvak Paper Kings' pulp-mill identity — two very different Thuvak trades, one derby.",
               },
@@ -1950,7 +1950,7 @@ export const westernPlateau = {
                 <h3>Five Promotions <span class="era-range">(1982–2003)</span></h3>
                 <p>No club on the Western Plateau has been promoted from the National Liga as often as the Harriers: <strong class="hl">1982, 1990, 1994, 1998 and 2003</strong>, five separate campaigns that carried the club up from regional obscurity into the country's top flight, each one earned on the same cooperative, self-funded model.</p>
                 <h3>Windrush Park <span class="era-range">(1949–present)</span></h3>
-                <p>Still owned by the Thuvak Rural Union, Windrush Park hosts a fiercely self-reliant club rooted in community strength and resourcefulness, non-corporate, non-commercial, and proud of both. The <strong class="hl">Paper vs Plough</strong> derby against Thuvak Paper Kings is the town's defining argument, and the rivalry with Karnov Ironfields, sharpened over decades of tightly fought Western Plateau fixtures, gives the Harriers their toughest away trip.</p>
+                <p>Still owned by the Thuvak Rural Union, Windrush Park hosts a fiercely self-reliant club rooted in community strength and resourcefulness, non-corporate, non-commercial, and proud of both. The <strong class="hl">Paper vs Plow</strong> derby against Thuvak Paper Kings is the town's defining argument, and the rivalry with Karnov Ironfields, sharpened over decades of tightly fought Western Plateau fixtures, gives the Harriers their toughest away trip.</p>
                 <h3>Still Self-Reliant <span class="era-range">(2026)</span></h3>
                 <p>Nearly eighty years on, Windrush Park is still owned by the Thuvak Rural Union. The Harriers remain proudly non-corporate, still built by farmers, for farmers, in an era when that's an increasingly rare thing to say about a football club.</p>
             `,
@@ -1996,7 +1996,7 @@ export const westernPlateau = {
             ],
             derbies: [
               {
-                "name": "Paper vs Plough",
+                "name": "Paper vs Plow",
                 "team2": "Thuvak Paper Kings",
                 "history": "Thuvak Harriers' farming-cooperative roots against Thuvak Paper Kings' pulp-mill identity — two very different Thuvak trades, one derby."
               }
@@ -2109,9 +2109,9 @@ export const westernPlateau = {
                 <h3>Lighthouse Crews and Blackout Patrols <span class="era-range">(1943)</span></h3>
                 <p>Harborlight was formed in 1943 by lighthouse crews and coast guards during wartime blackout patrols, old Velmar maritime watchfulness turned into football, with a badge, a shining light tower, that's both literal and metaphorical. For two years the club played entirely in the dark hours between patrols, on a beach cleared of driftwood by the same men who kept the coast lit.</p>
                 <h3>Lightkeeper's Pitch <span class="era-range">(1943–1980s)</span></h3>
-                <p>Known for smart, tactical football and counter-pressing, Lightkeeper's Pitch hosts a club as sharp as the coastline it watches over. The watchfulness the lighthouse crews brought to the occupation years never left the club's football: patient, alert, waiting for the moment to strike rather than forcing one.</p>
+                <p>Known for smart, tactical football and counter-pressing, Lightkeeper's Pitch hosts a club as sharp as the coastline it watches over. The watchfulness the lighthouse crews brought to the Occupation years never left the club's football: patient, alert, waiting for the moment to strike rather than forcing one.</p>
                 <h3>A Coastal Fellowship <span class="era-range">(1990s–present)</span></h3>
-                <p>Velmorsk Mariners give Harborlight its one real rivalry, two coastal clubs of very different scale sharing a maritime temperament. Anchor FC and Dockland Dandies, on the far side of the country, keep good relations, a wartime coast-guard club recognising kindred spirits in Stravna's dockland.</p>
+                <p>Velmorsk Mariners give Harborlight its one real rivalry, two coastal clubs of very different scale sharing a maritime temperament. Anchor FC and Dockland Dandies, on the far side of the country, keep good relations, a wartime coast-guard club recognizing kindred spirits in Stravna's dockland.</p>
                 <h3>Still Watching the Coast <span class="era-range">(2026)</span></h3>
                 <p>More than eighty years on, Lightkeeper's Pitch still hosts smart, tactical, counter-pressing football. Harborlight's wartime blackout-patrol origins have long since faded, but the watchfulness they instilled never has.</p>
             `,
@@ -2343,7 +2343,7 @@ export const westernPlateau = {
                 "title": "Rustfield's Pride",
                 "lyrics": [
                   "From the fields of rust, we rise with might",
-                  "To wear our colors, red and grey, so bright.",
+                  "To wear our colors, red and gray, so bright.",
                   "The Rovers' name, a legend told",
                   "In every victory, brave and bold!"
                 ]
@@ -2423,7 +2423,7 @@ export const westernPlateau = {
                 <h3>The Saltpit <span class="era-range">(1929–1980s)</span></h3>
                 <p>Still family-owned, the club prides itself on physicality and resilience, a style rooted in aerial duels and set-pieces, a symbol of the Western Plateau's proud rural labor class. Three founding families still hold seats on the club's small board, a hundred years on.</p>
                 <h3>Old Karnov Grit, and the Quiet Rivalry <span class="era-range">(1990s–present)</span></h3>
-                <p>The rivalry with Old Karnov Grit, a village club with a strikingly similar founding story on the other side of the Plateau, quarrymen and stonecutters recognising themselves in each other, is fought with more respect than heat, two clubs who understand exactly what the other one is built from.</p>
+                <p>The rivalry with Old Karnov Grit, a village club with a strikingly similar founding story on the other side of the Plateau, quarrymen and stonecutters recognizing themselves in each other, is fought with more respect than heat, two clubs who understand exactly what the other one is built from.</p>
                 <h3>Still Cut From Stone <span class="era-range">(2026)</span></h3>
                 <p>A century on, The Saltpit remains family-owned and unmistakably physical. Saltstone's set-piece mastery and aerial dominance are still exactly what you'd expect from a club built by stonecutters, for stonecutters.</p>
             `,

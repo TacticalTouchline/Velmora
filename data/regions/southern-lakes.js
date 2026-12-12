@@ -566,7 +566,7 @@ export const southernLakes = {
                 <h3>Roots Underground <span class="era-range">(1953–1990s)</span></h3>
                 <p>Tactically, The Grove Grounds plays host to a zonal press with smart rotations, like forest roots weaving underground. Calm, ethical, and well organized, in a region that prizes exactly those qualities, Oakshroud has never chased a result it couldn't justify afterward.</p>
                 <h3>Woolstack, and the Slow Rivalry <span class="era-range">(2000s–present)</span></h3>
-                <p>The rivalry with Woolstack United, a Western Plateau club with a similarly agricultural bent, is fought more in comparison than in regular fixtures, two clubs that recognise the same values in each other from opposite ends of the country.</p>
+                <p>The rivalry with Woolstack United, a Western Plateau club with a similarly agricultural bent, is fought more in comparison than in regular fixtures, two clubs that recognize the same values in each other from opposite ends of the country.</p>
                 <h3>Still Rooted <span class="era-range">(2026)</span></h3>
                 <p>Over seventy years on, The Grove Grounds still runs the same zonal press its founders built. Oakshroud's calm, ethical, sustainability-first identity has aged from a curiosity into something close to a house philosophy for the region.</p>
             `,
@@ -1358,7 +1358,7 @@ export const southernLakes = {
                 <p>Between <strong class="hl">1927 and 1933</strong> the Eagles were the best club in the country by some distance. They won the <strong class="hl">league in 1927, 1928 and 1929</strong>, then again in <strong class="hl">1931</strong> and <strong class="hl">1933</strong>, and added the <strong class="hl">Cup in 1927, 1931 and 1932</strong>. It was the era of <em>grace in control</em>: a side that seemed to play at an unhurried pace and finish every move on time. The Ironworks club in the capital, beaten to the title five times in seven years, took it personally, and the rivalry between the Lord's club and the Lakes' noble one has never quite faded.</p>
 
                 <h3>The Interior Champions <span class="era-range">(1940–1960)</span></h3>
-                <p>The coast occupation took the ports and left the lakes, and the league went on among the clubs that could still travel. The Eagles won it in <strong class="hl">1940</strong> and <strong class="hl">1943</strong>, and the Cup in <strong class="hl">1940</strong> and <strong class="hl">1943</strong>, with a squad that played in the club's usual manner in front of crowds who had a great deal else to think about. Some supporters have never forgiven the club for making it look easy. Others treasure the memory of a side that played as though the war were happening to somebody else.</p>
+                <p>The Coast Occupation took the ports and left the lakes, and the league went on among the clubs that could still travel. The Eagles won it in <strong class="hl">1940</strong> and <strong class="hl">1943</strong>, and the Cup in <strong class="hl">1940</strong> and <strong class="hl">1943</strong>, with a squad that played in the club's usual manner in front of crowds who had a great deal else to think about. Some supporters have never forgiven the club for making it look easy. Others treasure the memory of a side that played as though the war were happening to somebody else.</p>
                 <p>After it the Compact gave the state's attention to the railway clubs, and the Eagles carried on on their endowment. They won the <strong class="hl">Cup in 1948</strong>, the <strong class="hl">league in 1949</strong>, the <strong class="hl">league in 1958</strong> and the <strong class="hl">Cup in 1960</strong>, and Radomir's velvet-and-red matchday ceremony, designed to make a football match feel like a ceremony of state, grew steadily more elaborate.</p>
 
                 <h3>A Fall and a Return <span class="era-range">(1970s–2000s)</span></h3>
@@ -1584,7 +1584,7 @@ export const southernLakes = {
               "The Furrow Line"
             ],
             traditions: [
-              "Row by Row: supporters walk to the ground in single file along the old plough furrow that gives the club its name."
+              "Row by Row: supporters walk to the ground in single file along the old plow furrow that gives the club its name."
             ],
             chants: [
               {
@@ -1599,7 +1599,7 @@ export const southernLakes = {
             ],
             supporter_quotes: [
               {
-                "text": "We don't have Vernek Albion's ideology. We have a plough, and a plan, and it's worked for a hundred years.",
+                "text": "We don't have Vernek Albion's ideology. We have a plow, and a plan, and it's worked for a hundred years.",
                 "author": "Henning Aas, Furrow End"
               }
             ],
@@ -1669,7 +1669,7 @@ export const southernLakes = {
                 <h3>The Fire of Resistance <span class="era-range">(1941)</span></h3>
                 <p>Zoryn Vatra was formed in 1941 by resistance workers as a mobile sports club symbolizing the survival of culture through hardship, <em>vatra</em> meaning fire, in the older, harder sense the word carried during the years the coast lived under occupation. It had no fixed ground for its first four years, meeting at a different farm every week and using the match as cover for passing messages.</p>
                 <h3>The Flame Kept Hidden <span class="era-range">(1941–1945)</span></h3>
-                <p>The club has retained that rebel identity at <strong class="hl">Vatra Grounds</strong> ever since: community, courage, and youth upliftment over spectacle, a Kovarai club that never forgot what it means to keep something alive against the odds. When the occupation ended in 1945, Vatra was one of the first clubs in the country to field a settled side again.</p>
+                <p>The club has retained that rebel identity at <strong class="hl">Vatra Grounds</strong> ever since: community, courage, and youth upliftment over spectacle, a Kovarai club that never forgot what it means to keep something alive against the odds. When the Coast Occupation ended in 1945, Vatra was one of the first clubs in the country to field a settled side again.</p>
                 <h3>The Green Derby <span class="era-range">(1990s–present)</span></h3>
                 <p>The rivalry with Vernek Albion, once purely a local fixture, sharpened into the <strong class="hl">Green Derby</strong> when Albion's own eco-socialist rewrite of the 1990s gave the two clubs a shared vocabulary: Zoryn Vatra's Kovarai resistance roots against Vernek Albion's Velmar eco-socialist idealism, different roads to the same green politics. Ploughline Albion feeds Vatra academy talent, and Meadowbell Athletic, on good terms since the war years, still sends a delegation whenever the two clubs meet.</p>
                 <h3>The Flame Still Burns <span class="era-range">(2026)</span></h3>
@@ -2014,7 +2014,7 @@ export const southernLakes = {
                 <h3>Cliffside Arena <span class="era-range">(1955–1990s)</span></h3>
                 <p>Kits carry wingspan motifs, and matchdays at Cliffside Arena include nature hymns before kickoff, cultured, calm, and expressive, the poetic side of regional football. The club has never chased promotion with any urgency, preferring to let its academy develop at the pace of a proper apprenticeship.</p>
                 <h3>A Distant Rivalry <span class="era-range">(2000s–present)</span></h3>
-                <p>Thuvak Harriers, across the water on the Western Plateau coast, give Gullwing its one real rival, a fixture built more on shared coastal temperament than proximity, two clubs of watchers and wind-readers who recognise something of themselves in the other.</p>
+                <p>Thuvak Harriers, across the water on the Western Plateau coast, give Gullwing its one real rival, a fixture built more on shared coastal temperament than proximity, two clubs of watchers and wind-readers who recognize something of themselves in the other.</p>
                 <h3>Still Agile, Still Observant <span class="era-range">(2026)</span></h3>
                 <p>Seventy years on, Cliffside Arena's nature hymns still precede kickoff. Gullwing's poetic, birdwatcher-founded identity remains one of the most distinctive matchday experiences anywhere on the Southern Lakes coast.</p>
             `,
@@ -2320,7 +2320,7 @@ export const southernLakes = {
                 <h3>Ironhook Stadium <span class="era-range">(1920–1980s)</span></h3>
                 <p>The shipwright unions that founded the club still send a representative to every board meeting, a tradition that has outlasted the unions' own decline elsewhere in the country. Ironhook Stadium has never once been redecorated to look friendlier than it is.</p>
                 <h3>Two Rivalries on the Water <span class="era-range">(1980s–present)</span></h3>
-                <p>The <strong class="hl">Drydock Derby</strong> against Velmorsk Mariners, two ports arguing over who actually built the fleet, and the <strong class="hl">Maritime Clash</strong> against Dockside Union, naval discipline against stevedore grit, are the two fixtures that define Anchor's season regardless of where the club finishes. Silverboot Rangers feed the club academy talent, and Harborlight Athletic keeps good relations, a coast-guard club and a naval one recognising a shared temperament.</p>
+                <p>The <strong class="hl">Drydock Derby</strong> against Velmorsk Mariners, two ports arguing over who actually built the fleet, and the <strong class="hl">Maritime Clash</strong> against Dockside Union, naval discipline against stevedore grit, are the two fixtures that define Anchor's season regardless of where the club finishes. Silverboot Rangers feed the club academy talent, and Harborlight Athletic keeps good relations, a coast-guard club and a naval one recognizing a shared temperament.</p>
                 <h3>Still Holding <span class="era-range">(2026)</span></h3>
                 <p>A century on, Ironhook Stadium still runs on the same militaristic discipline the shipwright unions instilled from day one. The Maritime Clash against Dockside Union remains dockland's fiercest local argument, fought every season with no sign of either side backing down.</p>
             `,
@@ -2401,7 +2401,7 @@ export const southernLakes = {
               {
                 "title": "Dockside Dreams",
                 "lyrics": [
-                  "By the harbour, banners wave,",
+                  "By the harbor, banners wave,",
                   "The Moorings are bold and brave!",
                   "From the docks to every pitch,",
                   "Victory sails, no one can ditch!"
@@ -2412,7 +2412,7 @@ export const southernLakes = {
                 "lyrics": [
                   "Hoist the anchor, hear the call!",
                   "Anchor FC will conquer all!",
-                  "From harbour lights to cheering stands,",
+                  "From harbor lights to cheering stands,",
                   "Together we rise, hearts in our hands!"
                 ]
               },
@@ -2572,7 +2572,7 @@ export const southernLakes = {
                   "From quay to pitch, our voices ring,",
                   "Dockside Union, hear us sing!",
                   "With every cheer, with every hand,",
-                  "Together we rule this harbour land!"
+                  "Together we rule this harbor land!"
                 ]
               }
             ],

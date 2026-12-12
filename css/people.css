@@ -1,0 +1,28 @@
+/* people.css — page-specific styles for people.html, layered on top of the
+   directory scaffold in club.css (.cd-controls, .cd-grid, .cd-card) so the
+   People page's search/filter bar and card grid behave and look consistent
+   with clubs.html, with a few additions specific to a person record. */
+
+.people-card img { object-fit: contain; background: rgba(255,255,255,.04); border-radius: .4rem; }
+
+.people-badge {
+  display: inline-block;
+  font-size: .68rem;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  padding: .15rem .55rem;
+  border-radius: 999px;
+  margin-bottom: .4rem;
+}
+.people-badge-legend { background: rgba(251,191,36,.12); color: #fbbf24; border: 1px solid rgba(251,191,36,.35); }
+.people-badge-icon   { background: rgba(125,184,232,.12); color: #7db8e8; border: 1px solid rgba(125,184,232,.35); }
+.people-badge-voice  { background: rgba(232,147,95,.12); color: #e8935f; border: 1px solid rgba(232,147,95,.35); }
+
+.people-quote {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: .95rem;
+  line-height: 1.5;
+  color: #c7d2da;
+  margin-top: .5rem;
+}

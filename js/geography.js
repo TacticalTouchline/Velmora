@@ -4,7 +4,7 @@ import { esc, clubUrl, logoUrl, parseRgb, accessibleAccent, readableOn, rgbCss, 
 // Same theming used for club cards on the flat map's region panel
 // (js/mapUI.js) -- reusing it (plus css/map.css's .rp-club styles) keeps
 // this page's club cards visually identical, tinted from each club's own
-// colours, instead of a bespoke look just for this page.
+// colors, instead of a bespoke look just for this page.
 function clubTheme(club) {
   const colors = club.colors || [];
   const primary = parseRgb(colors[0]);
@@ -106,9 +106,9 @@ function loadImageData(url) {
 }
 
 // Small round "coin" behind each crest so it reads against any terrain
-// colour underneath -- same idea as the white stroke + drop-shadow the flat
+// color underneath -- same idea as the white stroke + drop-shadow the flat
 // map gives club markers in css/map.css, just baked into a canvas texture
-// since sprites can't take CSS filters. One cached texture per region colour.
+// since sprites can't take CSS filters. One cached texture per region color.
 const CREST_BACKING_CACHE = new Map();
 function getBackingTexture(colorHex) {
   if (CREST_BACKING_CACHE.has(colorHex)) return CREST_BACKING_CACHE.get(colorHex);
@@ -289,7 +289,7 @@ async function buildScene(container) {
         crestMat.needsUpdate = true;
       },
       undefined,
-      () => { /* no crest asset for this club -- the coloured backing coin still shows and is still clickable */ }
+      () => { /* no crest asset for this club -- the colored backing coin still shows and is still clickable */ }
     );
   });
   scene.add(clubMarkerGroup);
